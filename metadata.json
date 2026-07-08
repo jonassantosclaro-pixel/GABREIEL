@@ -1,0 +1,6 @@
+{
+  "name": "Gabriell Concept Store",
+  "description": "Premium e-commerce for Gabriell Concept - streetwear, casual, and footwear fashion with a full-featured checkout, client dashboard, admin catalog, and local PDV system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
